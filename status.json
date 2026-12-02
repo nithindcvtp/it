@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T15:13:34+05:30",
+  "updated": "2026-12-02T10:42:25+05:30",
   "interval": 300,
   "isps": [
     {
@@ -7,43 +7,56 @@
       "name": "BSNL",
       "status": "UP",
       "latency_ms": 1,
-      "since": "2026-11-21T17:27:23+05:30"
+      "since": "2026-12-02T10:42:25+05:30"
     },
     {
       "site": "Calicut",
       "name": "VI",
       "status": "UP",
       "latency_ms": 1,
-      "since": "2026-11-21T17:27:23+05:30"
+      "since": "2026-12-02T10:42:25+05:30"
     },
     {
       "site": "Calicut",
       "name": "JIO",
-      "status": "PAUSED",
+      "status": "DOWN",
       "latency_ms": null,
-      "since": "2026-11-21T17:27:21+05:30"
+      "since": "2026-12-02T10:42:25+05:30"
     },
     {
       "site": "Calicut",
       "name": "ASIANTE",
       "status": "UP",
       "latency_ms": 1,
-      "since": "2026-11-21T17:27:23+05:30"
+      "since": "2026-12-02T10:42:25+05:30"
     },
     {
       "site": "Kodiyathur",
       "name": "BSNL",
       "status": "UP",
-      "latency_ms": 24,
-      "since": "2026-11-21T17:27:23+05:30"
+      "latency_ms": 4,
+      "since": "2026-12-02T10:42:25+05:30"
     },
     {
       "site": "Kodiyathur",
       "name": "KERALA VISION",
-      "status": "UP",
-      "latency_ms": 40,
-      "since": "2026-11-21T17:27:23+05:30"
+      "status": "DOWN",
+      "latency_ms": null,
+      "since": "2026-12-02T10:42:25+05:30"
     }
   ],
-  "events": []
+  "events": [
+    {
+      "time": "2026-12-02T10:42:25+05:30",
+      "site": "Kodiyathur",
+      "isp": "KERALA VISION",
+      "event": "DOWN"
+    },
+    {
+      "time": "2026-12-02T10:42:25+05:30",
+      "site": "Calicut",
+      "isp": "JIO",
+      "event": "DOWN"
+    }
+  ]
 }
