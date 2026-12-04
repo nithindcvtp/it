@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04T12:53:36+05:30",
+  "updated": "2026-12-04T13:03:58+05:30",
   "interval": 300,
   "isps": [
     {
       "site": "Calicut",
       "name": "BSNL",
-      "status": "UP",
-      "latency_ms": 1,
-      "since": "2026-12-04T12:38:02+05:30"
+      "status": "DOWN",
+      "latency_ms": null,
+      "since": "2026-12-04T13:03:58+05:30"
     },
     {
       "site": "Calicut",
@@ -34,18 +34,24 @@
       "site": "Kodiyathur",
       "name": "BSNL",
       "status": "UP",
-      "latency_ms": 7,
+      "latency_ms": 52,
       "since": "2026-12-04T12:38:02+05:30"
     },
     {
       "site": "Kodiyathur",
       "name": "KERALA VISION",
       "status": "UP",
-      "latency_ms": 10,
+      "latency_ms": 12,
       "since": "2026-12-04T12:43:12+05:30"
     }
   ],
   "events": [
+    {
+      "time": "2026-12-04T13:03:58+05:30",
+      "site": "Calicut",
+      "isp": "BSNL",
+      "event": "DOWN"
+    },
     {
       "time": "2026-12-04T12:43:12+05:30",
       "site": "Kodiyathur",
