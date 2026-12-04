@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:22:51+05:30",
+  "updated": "2026-12-04T05:33:04+05:30",
   "interval": 300,
   "isps": [
     {
@@ -13,7 +13,7 @@
       "site": "Calicut",
       "name": "VI",
       "status": "UP",
-      "latency_ms": 1,
+      "latency_ms": 2,
       "since": "2026-12-02T10:42:25+05:30"
     },
     {
@@ -41,7 +41,7 @@
       "site": "Kodiyathur",
       "name": "KERALA VISION",
       "status": "UP",
-      "latency_ms": 39,
+      "latency_ms": 32,
       "since": "2026-12-02T10:47:31+05:30"
     }
   ],
