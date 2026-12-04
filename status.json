@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:24:02+05:30",
+  "updated": "2026-12-04T06:34:14+05:30",
   "interval": 300,
   "isps": [
     {
@@ -34,7 +34,7 @@
       "site": "Kodiyathur",
       "name": "BSNL",
       "status": "UP",
-      "latency_ms": 55,
+      "latency_ms": 26,
       "since": "2026-12-02T12:14:43+05:30"
     },
     {
