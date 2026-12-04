@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:32:13+05:30",
+  "updated": "2026-12-04T12:38:02+05:30",
   "interval": 300,
   "isps": [
     {
@@ -7,71 +7,53 @@
       "name": "BSNL",
       "status": "UP",
       "latency_ms": 1,
-      "since": "2026-12-02T10:42:25+05:30"
+      "since": "2026-12-04T12:38:02+05:30"
     },
     {
       "site": "Calicut",
       "name": "VI",
       "status": "UP",
       "latency_ms": 1,
-      "since": "2026-12-02T10:42:25+05:30"
+      "since": "2026-12-04T12:38:02+05:30"
     },
     {
       "site": "Calicut",
       "name": "JIO",
-      "status": "PAUSED",
+      "status": "DOWN",
       "latency_ms": null,
-      "since": "2026-12-02T10:42:33+05:30"
+      "since": "2026-12-04T12:38:02+05:30"
     },
     {
       "site": "Calicut",
       "name": "ASIANTE",
       "status": "UP",
       "latency_ms": 1,
-      "since": "2026-12-02T10:42:25+05:30"
+      "since": "2026-12-04T12:38:02+05:30"
     },
     {
       "site": "Kodiyathur",
       "name": "BSNL",
       "status": "UP",
-      "latency_ms": 56,
-      "since": "2026-12-02T12:14:43+05:30"
+      "latency_ms": 4,
+      "since": "2026-12-04T12:38:02+05:30"
     },
     {
       "site": "Kodiyathur",
       "name": "KERALA VISION",
-      "status": "UP",
-      "latency_ms": 9,
-      "since": "2026-12-02T10:47:31+05:30"
+      "status": "DOWN",
+      "latency_ms": null,
+      "since": "2026-12-04T12:38:02+05:30"
     }
   ],
   "events": [
     {
-      "time": "2026-12-02T12:14:43+05:30",
-      "site": "Kodiyathur",
-      "isp": "BSNL",
-      "event": "RESTORED"
-    },
-    {
-      "time": "2026-12-02T12:09:36+05:30",
-      "site": "Kodiyathur",
-      "isp": "BSNL",
-      "event": "DOWN"
-    },
-    {
-      "time": "2026-12-02T10:47:31+05:30",
-      "site": "Kodiyathur",
-      "isp": "KERALA VISION",
-      "event": "RESTORED"
-    },
-    {
-      "time": "2026-12-02T10:42:25+05:30",
+      "time": "2026-12-04T12:38:02+05:30",
       "site": "Kodiyathur",
       "isp": "KERALA VISION",
       "event": "DOWN"
     },
     {
-      "time": "2026-12-02T10:42:25+05:30",
+      "time": "2026-12-04T12:38:02+05:30",
       "site": "Calicut",
       "isp": "JIO",
       "event": "DOWN"
