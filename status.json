@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:52:29+05:30",
+  "updated": "2026-12-05T12:57:40+05:30",
   "interval": 300,
   "isps": [
     {
@@ -34,18 +34,24 @@
       "site": "Kodiyathur",
       "name": "BSNL",
       "status": "UP",
-      "latency_ms": 51,
+      "latency_ms": 6,
       "since": "2026-12-04T12:38:02+05:30"
     },
     {
       "site": "Kodiyathur",
       "name": "KERALA VISION",
-      "status": "UP",
+      "status": "DOWN",
       "latency_ms": null,
-      "since": "2026-12-05T12:42:08+05:30"
+      "since": "2026-12-05T12:57:40+05:30"
     }
   ],
   "events": [
+    {
+      "time": "2026-12-05T12:57:40+05:30",
+      "site": "Kodiyathur",
+      "isp": "KERALA VISION",
+      "event": "DOWN"
+    },
     {
       "time": "2026-12-05T12:42:08+05:30",
       "site": "Kodiyathur",
