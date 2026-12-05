@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:15:20+05:30",
+  "updated": "2026-12-05T14:25:39+05:30",
   "interval": 300,
   "isps": [
     {
@@ -27,21 +27,21 @@
       "site": "Calicut",
       "name": "ASIANTE",
       "status": "UP",
-      "latency_ms": 2,
+      "latency_ms": 1,
       "since": "2026-12-04T12:38:02+05:30"
     },
     {
       "site": "Kodiyathur",
       "name": "BSNL",
       "status": "UP",
-      "latency_ms": 48,
+      "latency_ms": 49,
       "since": "2026-12-04T12:38:02+05:30"
     },
     {
       "site": "Kodiyathur",
       "name": "KERALA VISION",
       "status": "UP",
-      "latency_ms": 11,
+      "latency_ms": 32,
       "since": "2026-12-05T13:54:40+05:30"
     }
   ],
