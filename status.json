@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:41:59+05:30",
+  "updated": "2026-12-05T07:52:19+05:30",
   "interval": 300,
   "isps": [
     {
@@ -41,7 +41,7 @@
       "site": "Kodiyathur",
       "name": "KERALA VISION",
       "status": "UP",
-      "latency_ms": 33,
+      "latency_ms": 41,
       "since": "2026-12-04T12:43:12+05:30"
     }
   ],
